@@ -1,0 +1,34 @@
+{
+  "name": "oc-plugin-precompact",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenCode v2 plugin: compact before a new turn starts once context usage crosses a configurable share of the model window",
+  "license": "MIT",
+  "author": "xiaohui-zhangxh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaohui-zhangxh/oc-plugin-precompact.git"
+  },
+  "homepage": "https://github.com/xiaohui-zhangxh/oc-plugin-precompact#readme",
+  "bugs": {
+    "url": "https://github.com/xiaohui-zhangxh/oc-plugin-precompact/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "context",
+    "compaction",
+    "precompact"
+  ],
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "smoke": "python3 scripts/isolated-smoke.py"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.6.7"
+  },
+  "exports": {
+    ".": "./index.ts"
+  }
+}
